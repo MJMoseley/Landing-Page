@@ -1,0 +1,20 @@
+body {
+    font-family: roboto, sans-serif;
+}
+
+header {
+    display:flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    color: #f9faf8;
+    background-color: #1f2937;
+}
+
+.links {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    text-decoration: none;
+    list-style-type: none;
+    color: #f9faf8;
+}
